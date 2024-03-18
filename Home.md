@@ -2,7 +2,6 @@
 ## 1. [What is the ASU Edugate](#Introduction)
 ## 2. [How to Login into the ASU Edugate](#Login)
 ## 3. [Choose which course you want to see you have an assignment on it ](#the_courses)
-## 4. [How to ADD an assignment](#assignment)
 ***
 ## What is the ASU Edugate
 it's a system for applied science private university ,
@@ -16,9 +15,9 @@ It is directed to professors and students,
 # (STEP 2) YOU SHOULD ENTER YOUR UNIVERSITY EMAIL
 ![email](https://github.com/MustafaHahseem/asu/assets/163922458/36863fac-d637-4bb7-8cd3-6ee7aef32235)
 # (STEP 3) YOU SHOULD ENTER YOUR PASSWORD 
+![password](https://github.com/MustafaHahseem/asu/assets/163922458/7fc6bda2-91f0-42da-8062-a3064072a0cb)
 
 ***
-
-
-***
+# Choose which course you want to see you have an assignment on it
 ![mainpicedu](https://github.com/MustafaHahseem/asu/assets/163922458/2486c436-9369-4d16-a854-221e01063c03)
+***
