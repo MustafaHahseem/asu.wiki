@@ -14,6 +14,8 @@ It is directed to professors and students,
 # (STEP 1) Here you can see that you can press on (ASU - Account)
 ![edugate](https://github.com/MustafaHahseem/asu/assets/163922458/7ed4e19f-b890-4954-b4cd-d69fb287e281)
 # (STEP 2) YOU SHOULD ENTER YOUR UNIVERSITY EMAIL
+![email](https://github.com/MustafaHahseem/asu/assets/163922458/36863fac-d637-4bb7-8cd3-6ee7aef32235)
+# (STEP 3) YOU SHOULD ENTER YOUR PASSWORD 
 
 ***
 
