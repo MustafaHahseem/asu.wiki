@@ -1,9 +1,10 @@
 ## ASU Edugate
 ## 1. [What is the ASU Edugate](#Introduction)
-## 2. [how to Login into the ASU Edugate](#Login)
-## 3. [how to ass an assignment](#assignment)
+## 2. [How to Login into the ASU Edugate](#Login)
+## 3. [Choose which course you want to see you have an assignment on it ](#the_courses)
+## 4. [How to ADD an assignment](#assignment)
 ***
-## What is the ASU Edugate?
+## What is the ASU Edugate
 it's a system for applied science private university ,
 It is directed to professors and students,
  and through it you can view the courses and assignments required of the student and his absences.
@@ -11,5 +12,9 @@ It is directed to professors and students,
 ***
 ## How to Login into the ASU Edugate
 
-![edugate](https://github.com/MustafaHahseem/asu/assets/163922458/7dcac675-076a-403f-bd1c-e7beda4d6314)
+
 ***
+
+
+***
+![mainpicedu](https://github.com/MustafaHahseem/asu/assets/163922458/2486c436-9369-4d16-a854-221e01063c03)
