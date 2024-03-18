@@ -10,8 +10,10 @@ It is directed to professors and students,
  and through it you can view the courses and assignments required of the student and his absences.
 
 ***
-## How to Login into the ASU Edugate
-
+###  How to Login into the ASU Edugate
+# (STEP 1) Here you can see that you can press on (ASU - Account)
+![edugate](https://github.com/MustafaHahseem/asu/assets/163922458/7ed4e19f-b890-4954-b4cd-d69fb287e281)
+# (STEP 2) YOU SHOULD ENTER YOUR UNIVERSITY EMAIL
 
 ***
 
